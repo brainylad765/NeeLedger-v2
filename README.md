@@ -1,4 +1,4 @@
-# NeeLedger Frontend (BlockZen Carbon Registry)
+# NeeLedger Frontend (BlockZen Carbon Registry System)
 
 Cross-platform Flutter app for managing carbon credit projects, evidence verification with AI, and credit marketplace/wallet. Built for mobile-first experience (Android/iOS/web/desktop), constrained to ~420px width on larger screens.
 
