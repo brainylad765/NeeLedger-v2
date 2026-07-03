@@ -6,7 +6,7 @@ import '../widgets/custom_button.dart';
 import 'project_details_screen.dart';
 
 class YourProjectsScreen extends StatefulWidget {
-  const YourProjectsScreen({Key? key}) : super(key: key);
+  const YourProjectsScreen({super.key});
   static const routeName = '/your-projects';
 
   @override

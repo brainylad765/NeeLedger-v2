@@ -9,7 +9,7 @@ import 'package:google_fonts/google_fonts.dart';
 class ProjectDetailsScreen extends StatefulWidget {
   final Map<String, dynamic> project;
 
-  const ProjectDetailsScreen({Key? key, required this.project}) : super(key: key);
+  const ProjectDetailsScreen({super.key, required this.project});
 
   @override
   State<ProjectDetailsScreen> createState() => _ProjectDetailsScreenState();

@@ -34,7 +34,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
         );
 
         await _authRepository.createProfile(
-          userId: userCredential.user!.uid,
+          userId: userCredential.user!.id,
           fullName: _fullNameController.text.trim(),
           mobile: _mobileController.text.trim(),
           isProjectProponent: _selectedRole == 'Admin',
@@ -180,7 +180,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
 
                 // Role Dropdown
                 DropdownButtonFormField<String>(
-                  value: _selectedRole,
+                  initialValue: _selectedRole,
                   dropdownColor: Colors.black,
                   style: const TextStyle(color: Colors.white),
                   decoration: const InputDecoration(

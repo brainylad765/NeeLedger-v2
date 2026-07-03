@@ -15,7 +15,7 @@ import 'recent_trans.dart';
 import 'buffer_pool_screen.dart';
 
 class ProfileScreen extends StatefulWidget {
-  const ProfileScreen({Key? key}) : super(key: key);
+  const ProfileScreen({super.key});
   static const routeName = '/profile';
 
   @override

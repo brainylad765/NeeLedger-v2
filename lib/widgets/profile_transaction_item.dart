@@ -6,7 +6,7 @@ import 'package:intl/intl.dart';
 class ProfileTransactionItem extends StatelessWidget {
   final Transaction transaction;
 
-  const ProfileTransactionItem({Key? key, required this.transaction}) : super(key: key);
+  const ProfileTransactionItem({super.key, required this.transaction});
 
   @override
   Widget build(BuildContext context) {

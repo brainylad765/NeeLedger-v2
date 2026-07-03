@@ -12,7 +12,7 @@ import '../providers/evidence_provider.dart';
 import '../providers/project_provider.dart';
 
 class UploadsScreen extends StatefulWidget {
-  const UploadsScreen({Key? key}) : super(key: key);
+  const UploadsScreen({super.key});
   static const routeName = '/uploads';
 
   @override

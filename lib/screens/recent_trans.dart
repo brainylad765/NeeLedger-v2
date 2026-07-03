@@ -5,7 +5,7 @@ import '../providers/transaction_provider.dart';
 import '../widgets/profile_transaction_item.dart';
 
 class RecentTransScreen extends StatelessWidget {
-  const RecentTransScreen({Key? key}) : super(key: key);
+  const RecentTransScreen({super.key});
   static const routeName = '/recent-trans';
 
   @override

@@ -6,7 +6,6 @@ import 'market_wallet_screen.dart';
 import 'profile_screen.dart';
 import 'data_screen.dart';
 import 'projects_screen.dart';
-import 'welcome_screen.dart';
 import '../widgets/new_project_form.dart';
 
 class DashboardScreen extends StatefulWidget {

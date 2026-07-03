@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
 import 'package:provider/provider.dart';
-import 'package:google_fonts/google_fonts.dart';
 // ignore: depend_on_referenced_packages
 import 'package:webview_flutter_android/webview_flutter_android.dart';
 import 'package:webview_flutter/webview_flutter.dart';
@@ -10,9 +9,8 @@ import 'package:webview_flutter_platform_interface/webview_flutter_platform_inte
 import 'dart:io';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
-import 'auth_gate.dart'; // ✅ added
+// ✅ added
 
-import 'utils/constants.dart';
 import 'themes/app_theme.dart';
 
 import 'screens/onboarding_screen.dart';

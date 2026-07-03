@@ -228,7 +228,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       ...visibleIndices
                           .where((i) => i < _projects.length)
                           .map((i) => _buildProjectItem(_projects[i]))
-                          .toList(),
+                          ,
                       if (!_showAllProjects && _projects.length > 4) _buildShowMoreButton(),
                     ],
 

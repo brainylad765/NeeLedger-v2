@@ -23,7 +23,7 @@ class ProjectsApp extends StatelessWidget {
         fontFamily: 'Inter',
         // Use a dark background theme globally
         scaffoldBackgroundColor: const Color(0xFF0F1416),
-        appBarTheme: const AppBarTheme(color: Color(0xFF0F1416), elevation: 0),
+        appBarTheme: const AppBarTheme(backgroundColor: Color(0xFF0F1416), elevation: 0),
         textTheme: const TextTheme(
           bodyLarge: TextStyle(color: Colors.white),
           bodyMedium: TextStyle(color: Colors.white70),
@@ -209,7 +209,7 @@ class _ProjectsScreenState extends State<ProjectsScreen> {
                 child: ListView.separated(
                   scrollDirection: Axis.horizontal,
                   itemCount: _filters.length,
-                  separatorBuilder: (_, __) => const SizedBox(width: 12),
+                  separatorBuilder: (_, _) => const SizedBox(width: 12),
                   itemBuilder: (context, i) {
                     final f = _filters[i];
                     final selected = f == _selectedFilter;

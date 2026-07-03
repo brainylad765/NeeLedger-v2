@@ -3,7 +3,7 @@ import 'package:provider/provider.dart';
 import '../providers/buffer_pool_provider.dart';
 
 class BufferPoolScreen extends StatefulWidget {
-  const BufferPoolScreen({Key? key}) : super(key: key);
+  const BufferPoolScreen({super.key});
   static const routeName = '/buffer-pool';
 
   @override

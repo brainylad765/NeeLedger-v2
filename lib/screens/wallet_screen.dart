@@ -237,7 +237,7 @@ class WalletScreen extends StatelessWidget {
 
   static String _formattedNow() {
     final now = DateTime.now();
-    final twoDigits = (int n) => n.toString().padLeft(2, '0');
+    String twoDigits(int n) => n.toString().padLeft(2, '0');
     return '${twoDigits(now.hour)}:${twoDigits(now.minute)}';
   }
 }

@@ -5,7 +5,7 @@ import '../providers/upload_provider.dart';
 class DebugUploadsScreen extends StatefulWidget {
   static const String routeName = '/debug-uploads';
 
-  const DebugUploadsScreen({Key? key}) : super(key: key);
+  const DebugUploadsScreen({super.key});
 
   @override
   State<DebugUploadsScreen> createState() => _DebugUploadsScreenState();
